@@ -1,6 +1,6 @@
 import os
 
-ENTRY = '4 stars: the park route has 2 gates; he picks the far one so Mrs. Chen can say "handsome" twice, and he bows both times for me.'
+ENTRY = '2 stars: the suitcase came out at 7, by 7:04 I was sitting in it; he packed around me for 3 days and called that "almost ready."'
 
 assert 1 <= len(ENTRY) <= 199, len(ENTRY)
 
